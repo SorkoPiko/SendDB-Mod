@@ -1,5 +1,6 @@
 #include "DragNode.hpp"
 
+#include <Geode/cocos/touch_dispatcher/CCTouchDispatcher.h>
 #include <Geode/loader/Log.hpp>
 #include <Geode/ui/Layout.hpp>
 #include <utils/PointUtils.hpp>

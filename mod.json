@@ -1,14 +1,14 @@
 {
-	"geode": "5.0.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"id": "sorkopiko.senddb",
 	"name": "SendDB",
-	"version": "v1.1.1",
+	"version": "v1.1.2",
 	"developer": "SorkoPiko",
 	"description": "View SendDB data in-game",
 	"links": {
@@ -22,7 +22,7 @@
 		"utility"
 	],
 	"dependencies": {
-		"geode.node-ids": ">=v1.23.0",
+		"geode.node-ids": ">=v1.24.0",
 		"camila314.geode-uri": {
 			"version": ">=v1.0.3",
 			"required": false

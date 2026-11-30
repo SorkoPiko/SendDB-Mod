@@ -14,7 +14,7 @@ const Shader* ShaderCache::tryLoadShader(const ShaderKey& shaderKey) {
     if (const auto cachedVertexSource = getSource(vertexSourceCache, shaderKey.vertexPath)) {
         vertexSource = *cachedVertexSource;
     } else {
-        const std::filesystem::path vertexPath = Mod::get()->getResourcesDir() / shaderKey.vertexPath;
+        const asp::fs::Path vertexPath = Mod::get()->getResourcesDir() / shaderKey.vertexPath;
         const auto vertexSourceFs = file::readString(vertexPath);
         if (!vertexSourceFs) {
             log::error("failed to read vertex shader at path {}: {}", vertexPath, vertexSourceFs.unwrapErr());
@@ -28,7 +28,7 @@ const Shader* ShaderCache::tryLoadShader(const ShaderKey& shaderKey) {
     if (const auto cachedFragmentSource = getSource(fragmentSourceCache, shaderKey.fragmentPath)) {
         fragmentSource = *cachedFragmentSource;
     } else {
-        const std::filesystem::path fragmentPath = Mod::get()->getResourcesDir() / shaderKey.fragmentPath;
+        const asp::fs::Path fragmentPath = Mod::get()->getResourcesDir() / shaderKey.fragmentPath;
         const auto fragmentSourceFs = file::readString(fragmentPath);
         if (!fragmentSourceFs) {
             log::error("failed to read fragment shader at path {}: {}", fragmentPath, fragmentSourceFs.unwrapErr());

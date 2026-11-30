@@ -23,7 +23,7 @@ class $modify(LeaderboardsLayer) {
 
         CCNode* menu = getChildByID("right-side-menu");
 
-        m_fields->button = Build<ButtonSprite>::create(CCSprite::create("logo-small.png"_spr), 32, 0, 32.0f, 1.0f, true, customData ? "GJ_button_02.png" : "GJ_button_01.png", false)
+        m_fields->button = Build<ButtonSprite>::create(CCSprite::create("logo-small.png"_spr), 32, 0, 32.0f, 1.0f, true, customData ? "GJ_button_02.png" : "GJ_button_01.png", false, 0.0f)
                 .with([](ButtonSprite* sprite) {
                     sprite->updateSpriteOffset({ 0.0f, -1.5f });
                 })

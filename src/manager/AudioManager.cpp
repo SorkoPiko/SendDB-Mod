@@ -15,7 +15,7 @@ FMOD::Channel* create() {
     FMOD::System* system = FMODAudioEngine::sharedEngine()->m_system;
 
     system->createSound(
-        string::pathToString(Mod::get()->getResourcesDir() / "club.mp3").c_str(),
+        (Mod::get()->getResourcesDir() / "club.mp3").c_str(),
         FMOD_DEFAULT | FMOD_LOOP_NORMAL | FMOD_2D,
         nullptr,
         &sound
